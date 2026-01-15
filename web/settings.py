@@ -47,7 +47,7 @@ INSTALLED_APPS = [
     'accounts',
     'tailwind',
     'theme',
-    'django_browser_reload',
+    #'django_browser_reload',
 ]
 
 LOGIN_REDIRECT_URL = '/formula_app/'
@@ -93,9 +93,9 @@ WSGI_APPLICATION = 'web.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'stii_database',
-        'USER': 'stiiuser',
-        'PASSWORD': 'admin',
+        'NAME': 'postgres',
+        'USER': 'postgres',
+        'PASSWORD': 'postgres*=',
         'HOST': 'localhost',
         'PORT': '5432',
     }
